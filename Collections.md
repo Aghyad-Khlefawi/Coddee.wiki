@@ -1,1 +1,2 @@
-1- [AsyncObservableCollection](https://github.com/Aghyad-Khlefawi/Coddee/wiki/AsyncObservableCollection)
+* [AsyncObservableCollection](https://github.com/Aghyad-Khlefawi/Coddee/wiki/AsyncObservableCollection)
+* [AsyncObservableDictionary](https://github.com/Aghyad-Khlefawi/Coddee/wiki/AsyncObservableDictionary)
