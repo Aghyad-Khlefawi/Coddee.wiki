@@ -1,7 +1,7 @@
 * [ILogger](./ILogger)
-* [LoggerBase](./LoggerBase)
 * [LogRecord](./LogRecord)
 * [LogRecordTypes](./LogRecordTypes)
+* [LoggerBase](./LoggerBase)
 * [DebugOuputLogger](./DebugOuputLogger)
 * [LogAggregator](./LogAggregator)
 * [CacheLogger](./CacheLogger)
