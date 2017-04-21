@@ -1,5 +1,6 @@
 An [ILogger](./ILogger) that writes to the debug output.
 
+C# Example: 
 ```C#
 ILogger logger = new DebugOuputLogger();
 logger.Initialize(LogRecordTypes.Debug);
