@@ -1,6 +1,9 @@
 A simple [ObjectMapper](./IObjectMapper) implementation.
 This implementation is slower that the [ILObjectsMapper](./ILObjectsMapper) but this one can be using in Portable libraries (Xamarin,WUP,WindowsPhone,etc..)
 
+### Remarks
+The current implementation only supports one level of mapping but it's very fast for simple POCO objects mapping
+
 C# Example: 
 
 ```C#
