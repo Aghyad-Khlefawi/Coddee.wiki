@@ -13,6 +13,13 @@ For example in a WPF application if you bind a collection to a list of any UI el
 |----|-----------|
 |IsBusy|This property will be set to true when the FillAsync method is executing and false when is completed (Useful to bind to a busy indicator)
 |SelectedItem|Holds a reference to the selected item in the collection (Can be bound to SelectedItem property of a list or grid)
+
+#### Added Events
+|Name|Description|
+|----|-----------|
+|SelectedItemChanged|Triggered when the setter on the SelectedItem Property is called
+
+
 C# Example: 
 ```C#
 
