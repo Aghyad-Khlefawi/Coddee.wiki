@@ -4,6 +4,9 @@ for example if we need a repository that handles the Person objects then we need
 then we could have multiple implementation for that repository like a LineToSqlPersonRepository which uses an SQL server database to access the data or a RESTApiPersonRepository which uses a REST Api to access the data.
 The main idea is to use the interface (IPersonRepository) when working with the repository so the client businesses wont be concerned with how the data is being access and will be able to use the shared functionality that is defined in the interface (IPersonRepository).
 
+
+
+
 ## IRepository
 Contains the minimum requirements for a data repository
 
@@ -18,6 +21,8 @@ Contains the minimum requirements for a data repository
 |Name|Description|
 |----|-----------|
 |Initialize(IRepositoryManager,IObjectMapper,Type)|Do the required initialization for the repository.|
+
+
 
 
 ## IIndexedRepository\[TModel,TKey]
@@ -35,6 +40,8 @@ Extends the IRepository interface and contains an indexer to retrieve an item by
 |Item[TKey]|Gets the element with the specified key|
 
 
+
+
 ## IReadOnlyRepository\[TModel,TKey]
 Extends the IIndexedRepository interface and defines the functionality for reading all items in the repository
 
@@ -48,6 +55,9 @@ Extends the IIndexedRepository interface and defines the functionality for readi
 |Name|Description|
 |----|-----------|
 |GetItems|Returns all the items in the repository|
+
+
+
 
 ## ICRUDRepository\[TModel,TKey]
 Extends the IReadOnlyRepository interface and defines the functionality for CURD operations(Create,Update,Retrieve,Delete)
