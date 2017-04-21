@@ -17,11 +17,11 @@ string plainText = "My Secret content";
 string mySecretKey = "VERYSTRONGPASSWORD";
 byte[] encryptedBytes = EncryptionHelper.EncryptString(plainText, mySecretKey);
 string decryptedText = EncryptionHelper.Decrypt(encryptedBytes, mySecretKey);
-Console.WriteLine(decryptedText); //outputs My Secret content
+Console.WriteLine(decryptedText); //outputs: My Secret content
 
 //Encrypt to base64 string
 string encryptedString = EncryptionHelper.EncryptStringAsBase64(plainText, mySecretKey);
 decryptedText = EncryptionHelper.Decrypt(encryptedString, mySecretKey);
-Console.WriteLine(decryptedText); //outputs My Secret content
+Console.WriteLine(decryptedText); //outputs: My Secret content
 
 ```
