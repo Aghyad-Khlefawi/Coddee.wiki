@@ -5,8 +5,8 @@ This collection is a simple implementation of a ObservableCollection that is thr
 For example in a WPF application if you bind a collection to a list of any UI element then only the UI thread must add or edit the list.
 
 C# Example
-Set the owning thread in start of the application
-```C#
-    UISynchronizationContext.SetContext(SynchronizationContext.Current);
 
+1- Set the owning thread in start of the application
+```C#
+UISynchronizationContext.SetContext(SynchronizationContext.Current);
 ```
