@@ -8,9 +8,9 @@ method to convert to the target type.
 |RegisterMap[TSource, TTarget]|Register mapping information from source type to target type|
 |RegisterMap[TSource, TTarget](Action[TSource, TTarget])|Register mapping information from source type to target type using a defined action|
 |RegisterTwoWayMap[TType1, TType2]|Register mapping information between two types|
-|Map [TTarget](object)|Map an object to a new object of specific type |
-|MapCollection [TTarget](IList)|Map a collection of objects to a specific type|
-|MapInstance [TSource, TTarget](TSource,TTarget)|Maps the values of the source object to the target object|
+|Map\[TTarget](object)|Map an object to a new object of specific type |
+|MapCollection\[TTarget](IList)|Map a collection of objects to a specific type|
+|MapInstance\[TSource, TTarget](TSource,TTarget)|Maps the values of the source object to the target object|
 
 ### Remarks
 Before mapping the object you must register it's type first using on of the register methods.
