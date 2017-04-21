@@ -5,3 +5,4 @@ This wiki contains simple description and examples of the features available in 
 * [Common objects](./Common-objects)
 * [Collections](./Collections)
 * [Mappers](./Mappers)
+* [Loggers](./Loggers)
