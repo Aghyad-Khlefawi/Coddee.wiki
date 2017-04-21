@@ -3,4 +3,5 @@
 * [Collections](./Collections)
 * [Mappers](./Mappers)
 * [Loggers](./Loggers)
+* [Cryptography](./Cryptography)
 * [Data Access](./Data-Access)
