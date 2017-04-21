@@ -1,1 +1,1 @@
-* [IObjectMapper](/IObjectMapper)
+* [IObjectMapper](./IObjectMapper)
