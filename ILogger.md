@@ -2,9 +2,13 @@ Defines the basic functionality of an application logger.
 
 ### Available implemetation
 [DebugOuputLogger](./DebugOuputLogger)
+
 [LogAggregator](./LogAggregator)
+
 [CacheLogger](./CacheLogger)
+
 [FileLogger](./FileLogger)
+
 [StringLogger](./StringLogger)
 
 ### Methods
