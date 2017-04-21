@@ -1,5 +1,6 @@
 An [ILogger](./ILogger) that writes to a file.
 
+C# Example: 
 ```C#
 FileLogger logger = new FileLogger();
 logger.Initialize(LogRecordTypes.Debug,"log.txt");
