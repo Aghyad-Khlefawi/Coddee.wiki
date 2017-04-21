@@ -2,6 +2,7 @@ This interface defines a get only property called GetKey which is used to indica
 This property is used in the edit or delete operations or any other common operation that required to select a single object.
 
 C# Example:
+
 In this example the Person class is using a property called ID as its primary key
 ```C#
 public class Person:IUniqueObject<int>
