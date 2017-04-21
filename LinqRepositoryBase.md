@@ -74,3 +74,6 @@ A base implementation for a [ILinqRepository](./ILinqRepository) that extends Li
 |TTable|The LinqToSQL DataContext Table type|
 |TModel|The business entity model type|
 |TKey|The business entity model primary key type|
+
+## Examples
+[LinqRepository examples](./LinqRepository-examples)
