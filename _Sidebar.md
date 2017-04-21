@@ -2,3 +2,4 @@
 * [Common objects](./Common-objects)
 * [Collections](./Collections)
 * [Mappers](./Mappers)
+* [Loggers](./Loggers)
