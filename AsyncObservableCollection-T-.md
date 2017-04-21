@@ -37,17 +37,12 @@ collection.SelectedItemChanged += (sender, item) =>
 {
     MessageBox.Show($"An item was selected {item.FirstName}");
 };
-
-var person = new Person
-{
-    FirstName = "Aghyad"
-};
+var person = new Person{FirstName = "Aghyad"};
 
 //Add an item to the collection
 collection.Add(person);
 //Set the selected item (This will trigger the SelectedItemChanged event)
 collection.SelectedItem = person;
-
 //Add more items to the collection in this case using a method (GetFromDatabase) which returns Task<IEnumerable<Person>>
 await collection.FillAsync(GetFromDatabase());
 ```
