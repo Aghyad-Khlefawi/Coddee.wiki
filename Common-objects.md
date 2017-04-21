@@ -1,0 +1,1 @@
+* [IUniqueObject](https://github.com/Aghyad-Khlefawi/Coddee/wiki/IUniqueObject)
