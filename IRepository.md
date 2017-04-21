@@ -5,8 +5,12 @@ then we could have multiple implementation for that repository like a LineToSqlP
 The main idea is to use the interface (IPersonRepository) when working with the repository so the client businesses wont be concerned with how the data is being access and will be able to use the shared functionality that is defined in the interface (IPersonRepository).
 
 
----
+## Available implementation
+* [LinqToSQL Repositories](./LinqToSQL-Repositories)
+* [RESTApi Repositories](./RESTApi-Repositories)
+* [MongoDB Repositories](./MongoDB-Repositories)
 
+---
 
 ## IRepository
 Contains the minimum requirements for a data repository
@@ -79,3 +83,33 @@ Extends the IReadOnlyRepository interface and defines the functionality for CURD
 |InsertItem(TModel)|Inserts a new items to the repository|
 |DeleteItem(TModel)|Deletes an item from the repository |
 |DeleteItem(TKey)|Deletes an item from the repository by it's key|
+
+
+---
+
+
+C# Example: 
+
+```C#
+//The data model
+public class Person : IUniqueObject<int>
+{
+    public int ID { get; set; }
+    public string FirstName { get; set; }
+    public string LastName { get; set; }
+    public int GetKey { get { return ID; } }
+}
+
+//Defining the repository interface
+public interface IndexedPersonRepository : IIndexedRepository<Person, int>
+{
+}
+
+public interface IReadOnlyPersonRepository : IReadOnlyRepository<Person, int>
+{
+}
+
+public interface ICRUDPersonRepository : ICRUDRepository<Person, int>
+{
+}
+```
