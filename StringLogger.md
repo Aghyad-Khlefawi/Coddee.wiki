@@ -1,4 +1,4 @@
-An [ILogger](./ILogger) triggers an event on each log.
+An [ILogger](./ILogger) that triggers an event on each log.
 
 ### Events
 |Name|Description|
