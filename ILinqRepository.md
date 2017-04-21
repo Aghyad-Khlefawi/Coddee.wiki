@@ -9,3 +9,6 @@ An interface that extends [IRepository](./IRepository) and defines the minimum r
 |Name|Description|
 |----|-----------|
 |Initialize([LinqDBManager](./LinqDBManager),[IRepositoryManager](./IRepositoryManager),[IObjectMapper](./IObjectMapper),Type)|Does the required initialization for the repository|
+
+### Remarks
+See [LinqRepositoryBase](./LinqRepositoryBase) for examples.
