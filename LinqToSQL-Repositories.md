@@ -5,3 +5,4 @@ A good knowledge of the way that [LinqToSQL](https://msdn.microsoft.com/en-us/li
 * [LinqRepositoryBase](./LinqRepositoryBase)
 * [LinqRepositoryManager](./LinqRepositoryManager)
 * [LinqDBManager](./LinqDBManager)
+* [LinqRepository examples](./LinqRepository-examples)
