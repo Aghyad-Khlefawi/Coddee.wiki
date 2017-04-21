@@ -6,8 +6,13 @@ For example in a WPF application if you bind a collection to a list of any UI el
 |Name|Description|
 |----|-----------|
 |Fill|Copy the content of another collection|
-|FillAsync|Insert the reault of a Task<collection> to the collection|
+|FillAsync|Insert the result of a Task<collection> to the collection|
 
+#### Added Properties
+|Name|Description|
+|----|-----------|
+|IsBusy|This property will be set to true when the FillAsync method is executing and false when is completed (Useful to bind to a busy indicator)
+|SelectedItem|Holds a reference to the selected item in the collection (Can be bound to SelectedItem property of a list or grid)
 C# Example: 
 ```C#
 
