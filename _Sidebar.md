@@ -1,2 +1,3 @@
-* [Common objects](https://github.com/Aghyad-Khlefawi/Coddee/wiki/Common-objects)
-* [Collections](https://github.com/Aghyad-Khlefawi/Coddee/wiki/Collections)
+* [Common objects](./Common-objects)
+* [Collections](./Collections)
+* [Mappers](./Mappers)
