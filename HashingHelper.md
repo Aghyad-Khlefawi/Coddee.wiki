@@ -7,8 +7,8 @@ A static class containing a helper functions for hashing data.
 |HashedValue(string,string,HashAlgorithm)|Compute the hash value of a provided string|
 |HashedValue(string,HashAlgorithm)|Compute the hash value of a provided string|
 |GenerateRandomSalt(RNGCryptoServiceProvider,int)|Generate a random salt for the hashing|
-|ValidateHash(string,string,string,SymmetricAlgorithm)|Compares a hash to a plain text by hashing the plain text an comparing the hashes|
-|ValidateHashString64(string,string,string,SymmetricAlgorithm)|Validate a hash in Base64 format|
+|ValidateHash(string,string,string,HashAlgorithm)|Compares a hash to a plain text by hashing the plain text an comparing the hashes|
+|ValidateHashString64(string,string,string,HashAlgorithm)|Validate a hash in Base64 format|
 
 C# Example: 
 
