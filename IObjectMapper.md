@@ -2,6 +2,10 @@ This interface defines the required functionality for an object mapper.
 The way an object mapper works is that first you need to register the types you want to convert between then call the Map 
 method to convert to the target type.
 
+### Available implementations
+* [BasicObjectMapper](./BasicObjectMapper)
+* [ILObjectsMapper](./ILObjectsMapper)
+
 ### Methods
 |Name|Description|
 |----|-----------|
