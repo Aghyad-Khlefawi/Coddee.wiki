@@ -5,6 +5,7 @@ then we could have multiple implementation for that repository like a LineToSqlP
 The main idea is to use the interface (IPersonRepository) when working with the repository so the client businesses wont be concerned with how the data is being access and will be able to use the shared functionality that is defined in the interface (IPersonRepository).
 
 
+---
 
 
 ## IRepository
@@ -23,6 +24,7 @@ Contains the minimum requirements for a data repository
 |Initialize(IRepositoryManager,IObjectMapper,Type)|Do the required initialization for the repository.|
 
 
+---
 
 
 ## IIndexedRepository\[TModel,TKey]
@@ -40,6 +42,7 @@ Extends the IRepository interface and contains an indexer to retrieve an item by
 |Item[TKey]|Gets the element with the specified key|
 
 
+---
 
 
 ## IReadOnlyRepository\[TModel,TKey]
