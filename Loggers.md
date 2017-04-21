@@ -2,3 +2,8 @@
 * [LoggerBase](./LoggerBase)
 * [LogRecord](./LogRecord)
 * [LogRecordTypes](./LogRecordTypes)
+* [DebugOuputLogger](./DebugOuputLogger)
+* [LogAggregator](./LogAggregator)
+* [CacheLogger](./CacheLogger)
+* [FileLogger](./FileLogger)
+* [StringLogger](./StringLogger)
