@@ -60,6 +60,7 @@ Extends the IIndexedRepository interface and defines the functionality for readi
 |GetItems|Returns all the items in the repository|
 
 
+---
 
 
 ## ICRUDRepository\[TModel,TKey]
