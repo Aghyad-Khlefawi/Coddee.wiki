@@ -2,6 +2,7 @@ The data access layer implemented in this library is based on the [Repository pa
 
 
 * [IRepository](./IRepository)
+* [RepositoryAttribute](./RepositoryAttribute)
 * [IRepositoryManager](./IRepositoryManager)
 * [LinqToSQL Repositories](./LinqToSQL-Repositories)
 * [RESTApi Repositories](./RESTApi-Repositories)
